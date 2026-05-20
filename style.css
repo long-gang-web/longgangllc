@@ -65,6 +65,8 @@
     .bgD{background-color: var(--tempD); color:var(--bg);}
     .bgE{background-color: var(--tempE); }
 
+    .textD{color: var(--tempD);}
+
 
     /* sermons */
     #sermons{
@@ -141,6 +143,7 @@
     
 
     /* Hero */
+    .dis{display: none;}
     .hero{
       position:relative;
       overflow:hidden;
@@ -408,5 +411,6 @@
     @media (max-width: 520px){
       .footer-logo{margin:auto;width: 60%; }
       .mini-grid{grid-template-columns:1fr}
-      .hero{padding-top:46px}
+      .hero{padding-top:5em;background-size: 250%;}
+
     }
