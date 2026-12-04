@@ -148,7 +148,8 @@
       position:relative;
       overflow:hidden;
       padding: 64px 0 24px;
-      background: url('images/jesus-lionA.jpg') no-repeat;
+         background: url('https://pixabay.com/images/download/pezibear-wood-1776060_1920.jpg') no-repeat;
+      /* background: url('images/jesus-lionA.jpg') no-repeat; */
       background-size: cover;
 
     }
@@ -206,8 +207,8 @@
       position:relative;
       overflow:hidden;
       padding: 64px 0 24px;
-      background: url('https://pixabay.com/images/download/pezibear-wood-1776060_1920.jpg') no-repeat left center;
-      /*background: url('images/pray.jpg') no-repeat left center;*/
+      
+      background: url('images/pray.jpg') no-repeat left center;
       background-size: cover;
 
     }
