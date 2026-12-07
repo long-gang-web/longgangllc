@@ -239,6 +239,9 @@
 
     // DataTable
     let table = new DataTable('#myTable');
+    new DataTable('#myTable', {
+    order: [[0, 'desc']]
+    });
 
     // Footer year
     document.getElementById('year').textContent = new Date().getFullYear();
